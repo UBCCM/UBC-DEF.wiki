@@ -8,6 +8,9 @@ Welcome to the UBC-DEF wiki!
 
 ## Accessibility
 
+## Development guideline and tools
+* [Coding Convention](https://github.com/UBCCM/guides)
+
 
 ## Collection of resources in external places
 
