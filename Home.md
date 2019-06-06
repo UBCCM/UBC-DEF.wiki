@@ -3,6 +3,12 @@ Welcome to the UBC-DEF wiki!
 ## Goals and Principles
 [UBC-DEF Goals and Principles](https://drive.google.com/file/d/1O6SWfQu7MbR4-LGZWWqA6J96aT_aJCRI/view?usp=sharing)
 
+## Performance
+[UBC-DEF consideration on performance](https://github.com/UBCCM/UBC-DEF/wiki/Performance)
+
+## Accessibility
+
+
 ## Collection of resources in external places
 
 * [Service Team Role Descriptions](https://docs.google.com/spreadsheets/d/1qE0JiONTBqpFqueOFFcyHM77pv0mx7wIs56kz-G0WGA/edit?usp=sharing)
