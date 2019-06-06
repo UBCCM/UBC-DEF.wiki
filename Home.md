@@ -16,3 +16,4 @@ Welcome to the UBC-DEF wiki!
 * [User Needs and Stories, Principles, Scope](https://docs.google.com/spreadsheets/d/1_ZiSHz3NqnH-Cfzeacy2md21GmN9IdtnX7y_7635lbc/edit#gid=1184077381)
 * [HR Website Buildout / Planning](https://docs.google.com/spreadsheets/d/1wNZ-bDIff0nWkp4nWaQn7doKf3M_HhafMzHnvnaEO9c/edit?usp=sharing)
 * [Trello Board](https://trello.com/b/CGDzOsf8/clf-project)
+* [UBC commonly used Indigenous characters](https://docs.google.com/document/d/11WFjqmWti9GpoiXn7NlpzJM9udF6skLjrR5W6fHPuA8/edit?usp=sharing)
