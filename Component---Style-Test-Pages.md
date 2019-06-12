@@ -8,6 +8,7 @@
 ## Grid
 * [Grid](http://ws-bronze.webi.it.ubc.ca/sandbox/def/layout-grid/)
 * [Grid #2](http://ws-bronze.webi.it.ubc.ca/sandbox/def/layout-grid/test-grid.html)
+* [Grid examples with sample content](http://ws-bronze.webi.it.ubc.ca/sandbox/def/layout-grid/test-copy-grid.html)
 ## Components
 * [Cards](http://ws-bronze.webi.it.ubc.ca/sandbox/def/component-card/)
 ## Implementation Tests
